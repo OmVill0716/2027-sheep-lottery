@@ -1,7 +1,8 @@
 /**
  * Storybook専用の通し確認。
- * 固定サンプルの結果で6画面を行き来できるようにする。乱数による抽選と
- * アプリ本体のプレイ進行はStage 4で実装するため、ここでの遷移はStorybook内に閉じる。
+ * 固定サンプルの結果で6画面を行き来できるようにする、レビュー用のプレビュー。
+ * 乱数による抽選とアプリ本体のプレイ進行は src/game と src/App.tsx にあり、
+ * ここでの遷移はStorybook内に閉じる。
  */
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';

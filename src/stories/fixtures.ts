@@ -1,6 +1,6 @@
 /**
  * Storybook専用の固定サンプルデータ。
- * 本番の抽選はStage 4で実装する。ここでは乱数を使わず、常に同じ結果を返す。
+ * 本番の抽選は src/game/draw.ts で行う。ここでは乱数を使わず、常に同じ結果を返す。
  */
 import { PRIZE_BY_ID, PRIZES, type Prize, type PrizeId } from '../data/prizes';
 import type { RevealEffect } from '../types';
