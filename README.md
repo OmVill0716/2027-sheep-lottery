@@ -38,3 +38,9 @@ npm run build-storybook  # Storybookを storybook-static/ にビルド
 - [要件](docs/requirements.md)
 - [仕様一覧（結末を含みます）](docs/specification/index.md)
 - [画面設計（結末を含みます）](docs/design/wireframes.md)
+
+## ライセンスと画像素材
+
+ソースコードは [MITライセンス](LICENSE) で公開します。
+
+画像素材はGoogle Geminiで生成し、配信用にWebPへ変換しています。このリポジトリの画像素材は自由に利用・改変・再配布できます。

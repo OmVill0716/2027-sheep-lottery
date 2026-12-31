@@ -1,13 +1,13 @@
-import alpaca from '../assets/images/alpaca.jpeg';
-import butler from '../assets/images/butler.jpeg';
-import camel from '../assets/images/camel.jpeg';
-import cow from '../assets/images/cow.jpeg';
-import escaped from '../assets/images/escaped.jpeg';
-import fortunebox from '../assets/images/fortunebox.jpeg';
-import goat from '../assets/images/goat.jpeg';
-import jingisukan from '../assets/images/jingisukan.jpeg';
-import silhouette from '../assets/images/silhouette.jpeg';
-import woolSweater from '../assets/images/wool-sweater.jpeg';
+import alpaca from '../assets/images/alpaca.webp';
+import butler from '../assets/images/butler.webp';
+import camel from '../assets/images/camel.webp';
+import cow from '../assets/images/cow.webp';
+import escaped from '../assets/images/escaped.webp';
+import fortunebox from '../assets/images/fortunebox.webp';
+import goat from '../assets/images/goat.webp';
+import jingisukan from '../assets/images/jingisukan.webp';
+import silhouette from '../assets/images/silhouette.webp';
+import woolSweater from '../assets/images/wool-sweater.webp';
 
 export const images = {
   alpaca,
